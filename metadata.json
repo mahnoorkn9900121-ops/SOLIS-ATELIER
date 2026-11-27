@@ -1,0 +1,6 @@
+{
+  "name": "SOLIS ATELIER — Curated Objects, Fragrance & Acoustic Hardware",
+  "description": "A luxury direct-to-consumer e-commerce boutique featuring fine fragrances, acoustic hardware, minimalist horology, GSAP motion craft, and an AI shopping concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
